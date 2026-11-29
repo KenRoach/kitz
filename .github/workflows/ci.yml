@@ -50,9 +50,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - uses: pnpm/action-setup@v4
-        with:
-          version: 10
+      - uses: pnpm/action-setup@v4  # version comes from package.json packageManager
       - run: pnpm install --frozen-lockfile
       - run: pnpm --filter @kitz/web build
 
