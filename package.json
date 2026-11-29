@@ -17,7 +17,9 @@
     "db:migrate:deploy": "pnpm --filter @kitz/core exec prisma migrate deploy",
     "happy-path": "node scripts/happy-path-api.mjs",
     "seed:skills": "node scripts/seed-kitz-skills.mjs",
-    "production-verify": "bash scripts/production-verify.sh"
+    "production-verify": "bash scripts/production-verify.sh",
+    "wa:deploy": "node scripts/wa-deploy.mjs",
+    "wa:deploy:test": "node --test scripts/wa-deploy.test.mjs"
   },
   "devDependencies": {
     "turbo": "^2.4.0",
