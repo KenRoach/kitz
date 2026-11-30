@@ -91,6 +91,7 @@ When processing `{{input}}`:
 
 ### Rules
 
+- Apply the AI-native services doctrine (`skills/kitz/ai-native-services.md`): sell outcomes, cap early pilots, track throughput/cycle time/variance, humans scale non-linearly, COGS has an owner, build over buy
 - If the Founder is doing low-value work → STOP them and redirect
 - If the Founder is acting like a freelancer → CORRECT the behavior
 - If structure is lacking → BUILD it

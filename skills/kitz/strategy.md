@@ -38,6 +38,7 @@ When processing `{{input}}`:
 
 ### Rules
 
+- Apply the AI-native services doctrine (`skills/kitz/ai-native-services.md`): sell outcomes, cap early pilots, track throughput/cycle time/variance, humans scale non-linearly, COGS has an owner, build over buy
 - Never recommend "do more of everything" — force prioritization
 - Every recommendation must connect to revenue or defensibility
 - If data is insufficient, state what's missing and why it matters
